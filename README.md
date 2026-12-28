@@ -1,5 +1,7 @@
 <p align="center"><img src="icon.png" width="120" height="120" alt="Parimkiirlaen.ee logo"></p>
 
+[![Parimkiirlaen.ee MCP connector](https://glama.ai/mcp/connectors/ee.parimkiirlaen/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/ee.parimkiirlaen/mcp-server)
+
 # Parimkiirlaen.ee MCP Server
 
 You drew €1,000 from a credit line at 36% a year. How long until it is paid off at €60 a month? What if you only pay the 5% minimum?
