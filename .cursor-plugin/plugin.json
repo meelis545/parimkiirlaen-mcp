@@ -1,0 +1,25 @@
+{
+  "name": "parimkiirlaen",
+  "version": "1.0.0",
+  "description": "How Estonian credit lines are repaid, with dated sources, and how long a balance takes to pay off.",
+  "author": {
+    "name": "Credit Season OÜ",
+    "email": "credit@creditseason.com",
+    "url": "https://parimkiirlaen.ee/mcp-server/"
+  },
+  "homepage": "https://parimkiirlaen.ee/mcp-server/",
+  "repository": "https://github.com/meelis545/parimkiirlaen-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "estonia",
+    "credit-line",
+    "minimum-payment",
+    "debt-payoff",
+    "consumer-credit",
+    "estonian",
+    "streamable-http"
+  ],
+  "logo": "icon.png"
+}

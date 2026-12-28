@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "parimkiirlaen": {
+      "type": "http",
+      "url": "https://parimkiirlaen.ee/mcp"
+    }
+  }
+}

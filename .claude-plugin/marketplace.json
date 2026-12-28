@@ -1,0 +1,21 @@
+{
+  "name": "parimkiirlaen",
+  "owner": {
+    "name": "Credit Season OÜ",
+    "email": "credit@creditseason.com",
+    "url": "https://parimkiirlaen.ee/mcp-server/"
+  },
+  "metadata": {
+    "description": "How Estonian credit lines are repaid, with dated sources, and how long a balance takes to pay off.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "parimkiirlaen",
+      "source": "./",
+      "description": "How Estonian credit lines are repaid, with dated sources, and how long a balance takes to pay off.",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}
